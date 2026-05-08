@@ -1,6 +1,4 @@
-Copy this simple and human-readable README file below:
 
-```md
 # Assignment: Advanced Problem Solving in TypeScript and Object-Oriented Programming
 
 ## About
